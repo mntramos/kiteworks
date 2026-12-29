@@ -16,6 +16,8 @@ private val Muted = Color(0xFFA3949D)
 private val Amber = Color(0xFFF2B35C)
 private val AmberInk = Color(0xFF2B1A06)
 
+val NookMuted = Muted
+
 private val NookColors = darkColorScheme(
     primary = Amber,
     onPrimary = AmberInk,

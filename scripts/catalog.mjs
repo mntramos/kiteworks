@@ -115,6 +115,10 @@ for (const source of sources.apps) {
       const minSdk = Number(badging.match(/^(?:min)?[sS]dkVersion:'(\d+)'/m)?.[1] ?? 0)
       if (!minSdk) throw new Error('aapt2 found no minSdk')
 
+      // `gh api` returns raw snake_case JSON, unlike `gh release view --json`.
+      const updatedAt = release.published_at ?? release.created_at
+      if (!updatedAt) throw new Error('release has no publish date')
+
       const sha256 = createHash('sha256').update(readFileSync(apkPath)).digest('hex')
       const digest = asset.digest?.replace(/^sha256:/, '')
       if (digest && digest !== sha256) throw new Error('downloaded APK does not match the GitHub sha256 digest')
@@ -148,7 +152,7 @@ for (const source of sources.apps) {
         releaseUrl: release.html_url,
         sha256,
         sizeBytes: asset.size,
-        updatedAt: release.publishedAt,
+        updatedAt,
         releaseNotes: (release.body ?? '').replace(/\r\n/g, '\n').trim(),
         iconUrl: source.icon ? `${RAW_BASE}/${source.icon}` : null,
         screenshots,
