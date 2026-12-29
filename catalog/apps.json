@@ -74,6 +74,39 @@
           "alt": "Vaulti accounts screen listing six bank, card, and e-wallet balances"
         }
       ]
+    },
+    {
+      "id": "the-nook",
+      "name": "The Nook",
+      "category": "Tools",
+      "tagline": "My own Play Store: lists my apps and installs and updates them from GitHub Releases.",
+      "description": [
+        "The Nook reads this repo's catalog, shows which apps are installed, and downloads, checks, and installs APKs straight from their GitHub Releases.",
+        "An Updates tab lists installed apps with newer releases and can update them all; a once-a-day background check posts a notification when updates are waiting."
+      ],
+      "packageId": "com.app.thenook",
+      "repo": "https://github.com/mntramos/the-nook",
+      "versionName": "0.1.0",
+      "versionCode": 10000,
+      "minSdk": 26,
+      "prerelease": false,
+      "apkUrl": "https://github.com/mntramos/the-nook/releases/download/v0.1.0/the-nook-release-0.1.0.apk",
+      "releaseUrl": "https://github.com/mntramos/the-nook/releases/tag/v0.1.0",
+      "sha256": "77574f94b6d711f627ee91a72c88140e215463932eff7b727fa992d54b358090",
+      "sizeBytes": 9531242,
+      "updatedAt": "2026-12-29T17:42:15Z",
+      "releaseNotes": "First release: a personal Play Store that installs and updates my Android apps from their GitHub Releases.\n\n- Store list and app detail (screenshots, release notes, size, version, GitHub links)\n- Install / Update / Open from installed versionCode vs catalog versionCode\n- Downloads are SHA-256 checked against the catalog before PackageInstaller sees them\n- Updates tab with Update all; daily WorkManager check posts one update notification\n- Catalog from catalog/apps.json, regenerated with `npm run catalog`",
+      "iconUrl": "https://raw.githubusercontent.com/mntramos/the-nook/main/apps/the-nook/icon.webp",
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/mntramos/the-nook/main/apps/the-nook/store.webp",
+          "alt": "The Nook store tab listing Binged and Vaulti"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mntramos/the-nook/main/apps/the-nook/detail.webp",
+          "alt": "The Nook detail page for Vaulti with install button, screenshots, and release notes"
+        }
+      ]
     }
   ]
 }
