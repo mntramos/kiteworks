@@ -1,0 +1,54 @@
+{
+  "apps": [
+    {
+      "id": "binged",
+      "repo": "mntramos/Binged",
+      "name": "Binged",
+      "category": "Entertainment",
+      "tagline": "TV show tracker with an episode diary, rewatch ratings, and sync across devices.",
+      "description": [
+        "A focused TV tracker built around actually logging what you watch instead of wrestling with cluttered social feeds.",
+        "Browse your show library in a clean poster grid, track progress season by season, and keep a dated episode diary with ratings and rewatches."
+      ],
+      "screenshots": [
+        {
+          "file": "apps/binged/binged-shows.webp",
+          "alt": "Binged library screen showing five tracked shows in a poster grid"
+        },
+        {
+          "file": "apps/binged/binged-show-detail.webp",
+          "alt": "Binged show detail for The Mentalist, with a rating and the season one episode list"
+        },
+        {
+          "file": "apps/binged/binged-diary.webp",
+          "alt": "Binged diary for October 2026, listing watched Supernatural episodes with ratings"
+        }
+      ]
+    },
+    {
+      "id": "vaulti",
+      "repo": "mntramos/Vaulti",
+      "name": "Vaulti",
+      "category": "Finance",
+      "tagline": "Local-first personal finance tracker: accounts, budgets, goals, and optional cloud sync.",
+      "description": [
+        "A personal money ledger that keeps your balances and transaction history on your device first, with optional sync when you want it.",
+        "Track bank accounts, cards, and e-wallets alongside day-to-day expenses, budgets, and savings goals without ads or bank-scraping lock-in."
+      ],
+      "screenshots": [
+        {
+          "file": "apps/vaulti/vaulti-home.webp",
+          "alt": "Vaulti home screen showing net worth, account cards, and recent transactions"
+        },
+        {
+          "file": "apps/vaulti/vaulti-transactions.webp",
+          "alt": "Vaulti transactions screen listing expenses and a salary deposit"
+        },
+        {
+          "file": "apps/vaulti/vaulti-accounts.webp",
+          "alt": "Vaulti accounts screen listing six bank, card, and e-wallet balances"
+        }
+      ]
+    }
+  ]
+}
