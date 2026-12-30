@@ -10,6 +10,7 @@
         "A focused TV tracker built around actually logging what you watch instead of wrestling with cluttered social feeds.",
         "Browse your show library in a clean poster grid, track progress season by season, and keep a dated episode diary with ratings and rewatches."
       ],
+      "icon": "apps/binged/icon.webp",
       "screenshots": [
         {
           "file": "apps/binged/binged-shows.webp",
@@ -35,6 +36,7 @@
         "A personal money ledger that keeps your balances and transaction history on your device first, with optional sync when you want it.",
         "Track bank accounts, cards, and e-wallets alongside day-to-day expenses, budgets, and savings goals without ads or bank-scraping lock-in."
       ],
+      "icon": "apps/vaulti/icon.webp",
       "screenshots": [
         {
           "file": "apps/vaulti/vaulti-home.webp",
