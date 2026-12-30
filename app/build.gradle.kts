@@ -17,7 +17,7 @@ fun calculateVersionCode(versionName: String): Int {
     return major * 1_000_000 + minor * 10_000 + patch
 }
 
-val version = "0.1.0"
+val version = "0.1.1"
 
 android {
     namespace = "com.app.thenook"
