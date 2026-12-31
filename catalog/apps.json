@@ -22,18 +22,18 @@
       "sizeBytes": 6589429,
       "updatedAt": "2026-10-26T05:15:31Z",
       "releaseNotes": "Targets Android 16 (`targetSdk 36`), the API level Play requires for new apps and updates since 31 August 2026. Upgrading also needs a new launcher icon, since the old one still relied on the Android Studio template artwork.\n\n**New**\n- A new launcher icon: a dark gradient with a blue glow behind a television and a watched checkmark, drawn as vectors.\n- Themed (monochrome) icon support, so the launcher can tint it to match the system theme.\n- The Android Studio template icon set has been removed, along with the pre-rendered icon bitmaps it shipped with.\n\n**Fixes**\n- Deleting your account now removes your tracked shows and watched episodes from Firestore first, then removes the account. Previously the account was deleted first, which revoked the token and left the cloud data behind. If the cloud purge fails, the flow stops and tells you to retry instead of silently deleting only part of your data.\n- Cloud data is now deleted in batches, so accounts with thousands of logged episodes finish reliably instead of issuing one request per document.\n\n**Upgrading**\nYour tracked shows and diary are kept. No migration is needed and no data is re-entered.\n\nRequires Android 10 or newer.",
-      "iconUrl": "https://raw.githubusercontent.com/mntramos/the-nook/main/apps/binged/icon.webp",
+      "iconUrl": "https://raw.githubusercontent.com/mntramos/kiteworks/main/apps/binged/icon.webp",
       "screenshots": [
         {
-          "url": "https://raw.githubusercontent.com/mntramos/the-nook/main/apps/binged/binged-shows.webp",
+          "url": "https://raw.githubusercontent.com/mntramos/kiteworks/main/apps/binged/binged-shows.webp",
           "alt": "Binged library screen showing five tracked shows in a poster grid"
         },
         {
-          "url": "https://raw.githubusercontent.com/mntramos/the-nook/main/apps/binged/binged-show-detail.webp",
+          "url": "https://raw.githubusercontent.com/mntramos/kiteworks/main/apps/binged/binged-show-detail.webp",
           "alt": "Binged show detail for The Mentalist, with a rating and the season one episode list"
         },
         {
-          "url": "https://raw.githubusercontent.com/mntramos/the-nook/main/apps/binged/binged-diary.webp",
+          "url": "https://raw.githubusercontent.com/mntramos/kiteworks/main/apps/binged/binged-diary.webp",
           "alt": "Binged diary for October 2026, listing watched Supernatural episodes with ratings"
         }
       ]
@@ -59,52 +59,52 @@
       "sizeBytes": 4421694,
       "updatedAt": "2026-09-28T09:47:06Z",
       "releaseNotes": "## Features\n\n- **Edit accounts** — change an account's name and type straight from the account detail screen, including marking an `OTHER` account as a liability. Type changes apply the new type's default color, and flipping to/from a liability negates the stored balance so credit balances stay negative.\n- **Filter transactions by date range** — custom start/end picker, relocated to the overflow menu.\n- **Budget & goal forms as bottom sheets** — add and edit now open as fully expanded sheets instead of dialogs.\n- **Exclude from totals** — mark a transaction so it no longer counts toward income/expense totals.\n\n## Fixes\n\n- **System back on a non-Home tab** now returns to the dashboard instead of exiting the app. Overlay screens (account detail, settings, add/edit transaction, categories) still pop to the previous screen as expected, and back on Home still exits.\n- **Stale monthly totals** after editing a transaction's income/expense, plus broken tab navigation after tapping \"See all transactions\".\n- **Duplicate categories are now impossible** — detection is case-insensitive and whitespace-tolerant, enforced atomically in the data layer rather than by a UI pre-check, and applied to Firestore sync pulls too. An existing database with duplicate category rows is cleaned up automatically on upgrade.\n- **Categories are included in export/import** — backups now round-trip your category list. The export format moved to `version: 2`; existing v1 files still import correctly.\n- Date range picker renders full-width instead of cramped, with a single-line headline that no longer wraps.\n- Correct empty-state message when a transaction filter returns no results.\n\n## Chores\n\n- R8 resource shrinking enabled for release builds, cutting the APK down to 4.2 MB.\n- Signing config moved to `local.properties` so no credentials live in tracked build files.\n\n---\n\n`versionCode` 10003 · `minSdk` 26 · `targetSdk` 35",
-      "iconUrl": "https://raw.githubusercontent.com/mntramos/the-nook/main/apps/vaulti/icon.webp",
+      "iconUrl": "https://raw.githubusercontent.com/mntramos/kiteworks/main/apps/vaulti/icon.webp",
       "screenshots": [
         {
-          "url": "https://raw.githubusercontent.com/mntramos/the-nook/main/apps/vaulti/vaulti-home.webp",
+          "url": "https://raw.githubusercontent.com/mntramos/kiteworks/main/apps/vaulti/vaulti-home.webp",
           "alt": "Vaulti home screen showing net worth, account cards, and recent transactions"
         },
         {
-          "url": "https://raw.githubusercontent.com/mntramos/the-nook/main/apps/vaulti/vaulti-transactions.webp",
+          "url": "https://raw.githubusercontent.com/mntramos/kiteworks/main/apps/vaulti/vaulti-transactions.webp",
           "alt": "Vaulti transactions screen listing expenses and a salary deposit"
         },
         {
-          "url": "https://raw.githubusercontent.com/mntramos/the-nook/main/apps/vaulti/vaulti-accounts.webp",
+          "url": "https://raw.githubusercontent.com/mntramos/kiteworks/main/apps/vaulti/vaulti-accounts.webp",
           "alt": "Vaulti accounts screen listing six bank, card, and e-wallet balances"
         }
       ]
     },
     {
-      "id": "the-nook",
-      "name": "The Nook",
+      "id": "kiteworks",
+      "name": "Kiteworks",
       "category": "Tools",
       "tagline": "My own Play Store: lists my apps and installs and updates them from GitHub Releases.",
       "description": [
-        "The Nook reads this repo's catalog, shows which apps are installed, and downloads, checks, and installs APKs straight from their GitHub Releases.",
+        "Kiteworks reads this repo's catalog, shows which apps are installed, and downloads, checks, and installs APKs straight from their GitHub Releases.",
         "An Updates tab lists installed apps with newer releases and can update them all; a once-a-day background check posts a notification when updates are waiting."
       ],
-      "packageId": "com.app.thenook",
-      "repo": "https://github.com/mntramos/the-nook",
+      "packageId": "com.app.kiteworks",
+      "repo": "https://github.com/mntramos/kiteworks",
       "versionName": "0.1.1",
       "versionCode": 10001,
       "minSdk": 26,
       "prerelease": false,
-      "apkUrl": "https://github.com/mntramos/the-nook/releases/download/v0.1.1/the-nook-release-0.1.1.apk",
-      "releaseUrl": "https://github.com/mntramos/the-nook/releases/tag/v0.1.1",
-      "sha256": "3ba28af5793eedff873dace741ecab065061cab5674b10c648a6e2861f797ef1",
-      "sizeBytes": 9495396,
+      "apkUrl": "https://github.com/mntramos/kiteworks/releases/download/v0.1.1/kiteworks-release-0.1.1.apk",
+      "releaseUrl": "https://github.com/mntramos/kiteworks/releases/tag/v0.1.1",
+      "sha256": "efcf68cda4976259a1a8ed7396974dc07324c9929072e66695f1dba613001230",
+      "sizeBytes": 9966212,
       "updatedAt": "2026-12-30T15:01:50Z",
-      "releaseNotes": "**New**\n- Stacked Nook launcher icon, with themed (monochrome) support.\n- Catalog now shows the real app icons for Binged and Vaulti.\n\n**Upgrading**\nYour installed apps and catalog are kept. No migration is needed.",
-      "iconUrl": "https://raw.githubusercontent.com/mntramos/the-nook/main/apps/the-nook/icon.webp",
+      "releaseNotes": "**New**\n- Stacked Kiteworks launcher icon, with themed (monochrome) support.\n- Catalog now shows the real app icons for Binged and Vaulti.\n\n**Upgrading**\nYour installed apps and catalog are kept. No migration is needed.",
+      "iconUrl": "https://raw.githubusercontent.com/mntramos/kiteworks/main/apps/kiteworks/icon.webp",
       "screenshots": [
         {
-          "url": "https://raw.githubusercontent.com/mntramos/the-nook/main/apps/the-nook/store.webp",
-          "alt": "The Nook store tab listing Binged and Vaulti"
+          "url": "https://raw.githubusercontent.com/mntramos/kiteworks/main/apps/kiteworks/kiteworks-store.webp",
+          "alt": "Kiteworks catalog showing the latest release, search, category filters, and project list"
         },
         {
-          "url": "https://raw.githubusercontent.com/mntramos/the-nook/main/apps/the-nook/detail.webp",
-          "alt": "The Nook detail page for Vaulti with install button, screenshots, and release notes"
+          "url": "https://raw.githubusercontent.com/mntramos/kiteworks/main/apps/kiteworks/kiteworks-detail.webp",
+          "alt": "Kiteworks detail page showing the signed APK badge, release notes, and SHA-256 verification"
         }
       ]
     }

@@ -20,13 +20,13 @@ fun calculateVersionCode(versionName: String): Int {
 val version = "0.1.1"
 
 android {
-    namespace = "com.app.thenook"
+    namespace = "com.app.kiteworks"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.app.thenook"
+        applicationId = "com.app.kiteworks"
         minSdk = 26
         targetSdk = 37
 
@@ -37,7 +37,7 @@ android {
     signingConfigs {
         create("release") {
             storeFile = rootProject.file(
-                localProperties.getProperty("RELEASE_STORE_FILE") ?: "keystore/the-nook.jks"
+                localProperties.getProperty("RELEASE_STORE_FILE") ?: "keystore/kiteworks.jks"
             )
             storePassword = localProperties.getProperty("RELEASE_STORE_PASSWORD")
             keyAlias = localProperties.getProperty("RELEASE_KEY_ALIAS")
@@ -71,7 +71,7 @@ android {
 androidComponents {
     onVariants { variant ->
         variant.outputs.forEach { output ->
-            output.outputFileName.set("the-nook-${variant.buildType}-$version.apk")
+            output.outputFileName.set("kiteworks-${variant.buildType}-$version.apk")
         }
     }
 }

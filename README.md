@@ -1,4 +1,4 @@
-# The Nook
+# Kiteworks
 
 A personal Play Store for my Android apps. The phone app reads `catalog/apps.json`, shows what
 is installed, and downloads, verifies, and installs APKs straight from GitHub Releases.
@@ -16,8 +16,8 @@ The repo is two things side by side:
 - **Install flow.** Download to cache → SHA-256 check against the catalog → `PackageInstaller`
   session → Android's own confirm dialog. Downloads are verified before anything is handed to
   the installer; a mismatch shows "Checksum mismatch" and stops.
-- **Permissions.** `REQUEST_INSTALL_PACKAGES` (user must allow "Install unknown apps" for The
-  Nook once, the app sends them to that Settings page), `POST_NOTIFICATIONS` (asked at launch
+- **Permissions.** `REQUEST_INSTALL_PACKAGES` (user must allow "Install unknown apps" for
+  Kiteworks once, the app sends them to that Settings page), `POST_NOTIFICATIONS` (asked at launch
   on Android 13+), and `<queries>` so installed launcher apps are visible on API 30+.
 - **Background check.** WorkManager runs `UpdateCheckWorker` about once a day; if an installed
   app has a newer catalog version it posts one "N updates available" notification that opens
@@ -64,21 +64,21 @@ assets, downloads each APK to check its versionCode and hash against GitHub's as
 writes nothing if any check fails. `raw.githubusercontent.com` caches files for up to 5
 minutes, so a fresh catalog may take that long to reach devices.
 
-## Release The Nook
+## Release Kiteworks
 
 1. Bump `val version` in `app/build.gradle.kts` (versionCode follows
    `major*1_000_000 + minor*10_000 + patch`), commit, push.
-2. `./gradlew testDebugUnitTest assembleRelease` → `app/build/outputs/apk/release/the-nook-release-<version>.apk`.
-3. `gh release create v<version> app/build/outputs/apk/release/the-nook-release-<version>.apk --title "The Nook <version>" --notes "…"`
-4. `npm run catalog` and commit the updated `catalog/apps.json`. The Nook lists itself, so the
+2. `./gradlew testDebugUnitTest assembleRelease` → `app/build/outputs/apk/release/kiteworks-release-<version>.apk`.
+3. `gh release create v<version> app/build/outputs/apk/release/kiteworks-release-<version>.apk --title "Kiteworks <version>" --notes "…"`
+4. `npm run catalog` and commit the updated `catalog/apps.json`. Kiteworks lists itself, so the
    next release shows up as an in-app update.
 
 ## Signing
 
-Release builds are signed with `keystore/the-nook.jks`; the passwords live in the git-ignored
+Release builds are signed with `keystore/kiteworks.jks`; the passwords live in the git-ignored
 `local.properties` (`RELEASE_STORE_FILE`, `RELEASE_STORE_PASSWORD`, `RELEASE_KEY_ALIAS`,
 `RELEASE_KEY_PASSWORD`). Both are outside the repo on purpose. **Back them up**: losing either
-means The Nook can never be updated in place, only reinstalled under a new signature.
+means Kiteworks can never be updated in place, only reinstalled under a new signature.
 
 ## Checks
 

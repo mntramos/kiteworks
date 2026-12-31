@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "The Nook"
+rootProject.name = "Kiteworks"
 include(":app")

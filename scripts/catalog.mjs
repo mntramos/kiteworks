@@ -17,7 +17,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const RAW_BASE = 'https://raw.githubusercontent.com/mntramos/the-nook/main'
+const RAW_BASE = 'https://raw.githubusercontent.com/mntramos/kiteworks/main'
 const REPO_OWNER = 'mntramos'
 const problems = []
 
@@ -94,7 +94,7 @@ for (const source of sources.apps) {
       throw new Error(`unexpected apk URL ${asset.browser_download_url}`)
     }
 
-    const dir = mkdtempSync(path.join(tmpdir(), 'nook-catalog-'))
+    const dir = mkdtempSync(path.join(tmpdir(), 'kiteworks-catalog-'))
     let badging
     let apkPath
     try {

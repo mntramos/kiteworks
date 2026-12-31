@@ -53,24 +53,24 @@
       ]
     },
     {
-      "id": "the-nook",
-      "repo": "mntramos/the-nook",
-      "name": "The Nook",
+      "id": "kiteworks",
+      "repo": "mntramos/kiteworks",
+      "name": "Kiteworks",
       "category": "Tools",
       "tagline": "My own Play Store: lists my apps and installs and updates them from GitHub Releases.",
       "description": [
-        "The Nook reads this repo's catalog, shows which apps are installed, and downloads, checks, and installs APKs straight from their GitHub Releases.",
+        "Kiteworks reads this repo's catalog, shows which apps are installed, and downloads, checks, and installs APKs straight from their GitHub Releases.",
         "An Updates tab lists installed apps with newer releases and can update them all; a once-a-day background check posts a notification when updates are waiting."
       ],
-      "icon": "apps/the-nook/icon.webp",
+      "icon": "apps/kiteworks/icon.webp",
       "screenshots": [
         {
-          "file": "apps/the-nook/store.webp",
-          "alt": "The Nook store tab listing Binged and Vaulti"
+          "file": "apps/kiteworks/kiteworks-store.webp",
+          "alt": "Kiteworks catalog showing the latest release, search, category filters, and project list"
         },
         {
-          "file": "apps/the-nook/detail.webp",
-          "alt": "The Nook detail page for Vaulti with install button, screenshots, and release notes"
+          "file": "apps/kiteworks/kiteworks-detail.webp",
+          "alt": "Kiteworks detail page showing the signed APK badge, release notes, and SHA-256 verification"
         }
       ]
     }
