@@ -7,6 +7,7 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
 import androidx.compose.runtime.getValue
+import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.app.kiteworks.ui.KiteworksRoot
 import com.app.kiteworks.ui.StoreViewModel
@@ -20,6 +21,7 @@ class MainActivity : ComponentActivity() {
     private val tabRequest = MutableStateFlow<String?>(null)
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        installSplashScreen()
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         if (savedInstanceState == null) tabRequest.value = intent?.getStringExtra(EXTRA_TAB)

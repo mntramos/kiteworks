@@ -4,4 +4,10 @@
     <style name="Theme.Kiteworks" parent="android:Theme.Material.Light.NoActionBar">
         <item name="android:windowBackground">@color/surface</item>
     </style>
+
+    <style name="Theme.Kiteworks.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/surface</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_screen</item>
+        <item name="postSplashScreenTheme">@style/Theme.Kiteworks</item>
+    </style>
 </resources>

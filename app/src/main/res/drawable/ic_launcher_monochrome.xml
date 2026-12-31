@@ -5,8 +5,8 @@
     android:viewportWidth="108"
     android:viewportHeight="108">
     <group
-        android:translateX="24.67"
-        android:translateY="20.12"
+        android:translateX="24.672"
+        android:translateY="24.672"
         android:scaleX="0.0611"
         android:scaleY="0.0611">
         <group android:translateY="960">
