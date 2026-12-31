@@ -17,7 +17,7 @@ fun calculateVersionCode(versionName: String): Int {
     return major * 1_000_000 + minor * 10_000 + patch
 }
 
-val version = "0.1.1"
+val version = "0.2.0"
 
 android {
     namespace = "com.app.kiteworks"
